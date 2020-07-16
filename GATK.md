@@ -1,7 +1,6 @@
 # overview
-|tools|function|
+|Name|summary|
 |:-:|:-:|
 |HaplotypeCaller|germline SNP and indel caller| 
-
-
-# DepthOfCoverage
+|MuTect2|Call somatic SNPs and indels via local re-assembly of haplotypes|
+|DepthOfCoverage|...|
