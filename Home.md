@@ -1,1 +1,12 @@
-Welcome to the hello_kitty wiki!
+# sequencer
+
+# aligner
+
+# snp/indel caller
+
+## tools
+GATK HaplotypeCaller
+
+# cnv caller
+
+# sv caller
